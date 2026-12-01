@@ -239,6 +239,13 @@
             "image":"4.jpg",
             "location":"UK",
             "url":"arena-uk-2026"
+        },
+        "11260":{
+            "title":"Arena Europe",
+            "role":"Tour Crew",
+            "image":"37.jpg",
+            "location":"Europe",
+            "url":"arena-europe-2026"
         }
     }
 }
